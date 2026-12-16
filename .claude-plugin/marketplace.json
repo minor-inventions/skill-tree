@@ -9,19 +9,19 @@
       "name": "plan",
       "source": "./plugins/plan",
       "description": "Settle what to build: interview, product calls, specs, tickets, decision records.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "build",
       "source": "./plugins/build",
       "description": "Build and ship it: test-first, bug hunting, review, PRs, merge conflicts, architecture, prototypes.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "design",
       "source": "./plugins/design",
-      "description": "Shape and polish the interface: concept loop, design loop and its stages, visual explainers, diagrams.",
-      "version": "0.1.0"
+      "description": "Shape and polish the interface: concept loop, design loop, visual explainers and diagrams.",
+      "version": "0.2.0"
     },
     {
       "name": "upkeep",

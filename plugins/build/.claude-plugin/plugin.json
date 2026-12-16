@@ -1,6 +1,6 @@
 {
   "name": "build",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build and ship it: test-first, bug hunting, review, PRs, merge conflicts, architecture, prototypes.",
   "author": { "name": "Minor Inventions" },
   "homepage": "https://github.com/minor-inventions/skill-tree",

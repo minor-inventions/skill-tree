@@ -1,6 +1,6 @@
 ---
 name: concept-loop
-description: Work out how a feature should work, then how it should look, when its shape is still open. Writes the jobs, grounds them in prior art and the real app, draws 4 to 6 complete interaction models side by side, scores them in a matrix, gets the owner's pick, settles the look, cuts milestones and hands off to `to-spec`. Use when someone asks "how should this work", says "design this feature", "what should X look like", "redesign the onboarding", or when a feature changes how people use a screen and nobody has agreed on the model yet. Not for polishing one piece of a decided design (use `design-loop`) or deciding whether to build it at all (use `grill`).
+description: Work out how a feature should work, then how it should look, when its shape is still open. Writes the jobs, grounds them in prior art and the real app, draws 4 to 6 complete interaction models side by side, scores them in a matrix, gets the owner's pick, settles the look, cuts milestones and hands off to `to-spec`. Use when someone asks "how should this work", says "design this feature", "what should X look like", "redesign the onboarding", or when a feature changes how people use a screen and nobody has agreed on the model yet. Not for polishing one piece of a decided design (use `design-loop`) or deciding whether the problem is worth solving at all (use `product-compass`).
 ---
 
 # Concept loop
@@ -14,11 +14,18 @@ sections. If it's missing or a field is empty, read the code and ask.
 
 ## Check the entry point
 
-- Unsure the feature should exist? Run `grill` before this.
+- Unsure the problem is worth solving? That's `product-compass`, which runs only when
+  typed; suggest the owner run it first.
+- Shape agreed but details loose (rules, edge cases, scope)? That's `grill`.
 - Behaviour and look both undecided? Begin at phase 1.
 - Behaviour agreed, look undecided? Jump to phase 7.
 - A single component inside a settled design? That's `design-loop`.
 - Nothing undecided? Build it with `tdd`.
+
+When a question in any phase can only be settled by running code ("does this flow feel
+slow?", "is this state model too fiddly?"), run `prototype` on that one question and fold
+its answer back into the board or the matrix. The loop keeps the shape; the prototype
+only answers the question.
 
 Downstream, the result flows through `to-spec`, `to-tickets`, `tdd`, `code-review` and
 `pr`, in that order.

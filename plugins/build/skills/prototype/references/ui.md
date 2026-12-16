@@ -2,7 +2,8 @@
 
 Three to five structurally different versions of one piece of UI, shown in the real app,
 with a small switcher to flip between them. The owner compares, picks or combines, and
-the rest is deleted. If the question is about rules or state, use `logic.md` instead.
+the rest is deleted. If the question is about rules or state, use `logic.md` instead. If
+the interaction model itself is still open, stop and use `concept-loop`.
 
 ## Where the variants live
 

@@ -1,16 +1,7 @@
----
-name: design-develop
-description: Draw 2 to 4 structurally different concepts for one UI piece side by side on a single self-contained HTML sheet, built from the product's real type, tokens, icons and copy, each with a one-line cost, then render it and look at it before asking the owner to pick. Use when someone wants to see options before building, asks for mockups, comps, wireframes or "a few directions", or when a polish pass has missed twice on the same element. Third stage of `design-loop`.
----
-
-# Design develop
+# Stage: develop
 
 A quick, disposable sheet of options for one piece of UI, made before any wiring exists so
 the owner can choose between real alternatives.
-
-Read the house file first (`docs/agents/house.md`, or wherever `CLAUDE.md` /
-`AGENTS.md` points). Use its Design section (rules, taste notes, tokens, platform
-limits). If it's missing or a field is empty, read the code and ask.
 
 **Render, then ask.** Listing directions in prose makes the owner picture each one, and
 what they picture won't match what you meant. Send the rendered sheet and your question
@@ -19,7 +10,7 @@ turns out blank for most rows.
 
 ## Anchor on the acceptance line
 
-Head the sheet with the acceptance line `design-define` produced. Without it, the owner
+Head the sheet with the acceptance line the define stage produced. Without it, the owner
 tends to choose the prettiest card, which is a different question from the one asked. When
 a concept meets the line best but looks weaker, point that out explicitly.
 
@@ -81,9 +72,9 @@ When the open risk is how the pick behaves with real data and real surroundings,
 
 ## Where files go
 
-Scratch sheets live in a git-ignored folder (the house file's Scratch and prototype folder, else `.context/`). If a sheet needs to
-travel, attach its screenshot to the tracker issue. Sheets don't belong in the repo.
-Remove scratch renders after the pick.
+Scratch sheets live in a git-ignored folder (the house file's Scratch and prototype
+folder, else `.context/`). If a sheet needs to travel, attach its screenshot to the
+tracker issue. Sheets don't belong in the repo. Remove scratch renders after the pick.
 
 ## Done when
 
