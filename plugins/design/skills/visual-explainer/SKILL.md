@@ -1,16 +1,29 @@
 ---
 name: visual-explainer
-description: Build one self-contained HTML page that explains a single argument mostly in pictures (charts, diagrams, tables, timelines, before/after panels) from a conversation, plan, document or dataset. Scrolling page by default, or a keynote-style deck to present. Use when someone asks for an explainer, a one-pager, an infographic, a visual summary, "make this easy to understand", "turn this into slides", or a walkthrough of how something works. For one standalone diagram use `diagram`; for UI concepts use `design-develop`.
+description: Build one self-contained HTML page that explains a single argument mostly in pictures (charts, diagrams, tables, timelines, before/after panels) from a conversation, plan, document or dataset. Scrolling page by default, or a keynote-style deck to present. Also draws one standalone diagram (boxes and arrows, a sequence, or layers) as inline SVG for a README, PR or doc. Use when someone asks for an explainer, a one-pager, an infographic, a visual summary, "make this easy to understand", "turn this into slides", or a walkthrough of how something works; or to "draw a diagram", "sketch the architecture", "show how these talk to each other", "draw the request flow" or "show the layers". For UI mockups use `design-loop`.
 ---
 
 # Visual explainer
 
-The page argues **one point, mainly through pictures**. It is not a place to unload
+An explainer argues **one point, mainly through pictures**. It is not a place to unload
 everything you know. Aim to move the reader from indifference to understanding using as
 little text as the idea will bear.
 
-You always produce **a single self-contained HTML file**. Save it to the house file's
-Scratch and prototype folder, else `.context/`, unless told where, and open it in a browser.
+## Pick the mode
+
+- **Explainer** (default): an argument in pictures, as a page or a deck. Follow the rest
+  of this file.
+- **Single diagram**: the request is for one figure about structure or flow (parts and
+  how they connect, who calls whom in what order, what sits on top of what), not a page
+  making a case. Follow [the diagram guide](references/diagram.md) instead of the steps
+  below, and output a standalone `.svg` file or an `<svg>` snippet.
+
+If the request says "diagram" but needs several figures plus a point to prove, it's an
+explainer; draw its figures with the diagram guide.
+
+In explainer mode you always produce **a single self-contained HTML file**. Save it to the
+house file's Scratch and prototype folder, else `.context/`, unless told where, and open
+it in a browser.
 
 When the caller specifies a type or theme, follow it. Otherwise choose from the defaults
 below and don't pester the user about it.
@@ -63,7 +76,8 @@ step-by-step reasoning.
 - Something with a **shape** (a trend, a ranking, a share of a total, a comparison):
   chart.
 - Something about **connections** (what links to what, what flows where, what contains
-  what): diagram.
+  what): diagram, following [the diagram guide](references/diagram.md) for type, labels
+  and layout, with colors taken from the theme's variables.
 - **Precise numbers**: table.
 
 Also consider timelines, labelled cutaway drawings, before/after or side-by-side panels,

@@ -1,20 +1,11 @@
----
-name: design-deliver
-description: Ship a finished design change: run the repo's full check, hand the change to `pr` with before/after captures and the acceptance line, and leave a short design note where the house file says so the next loop starts from what was learned. Use when a refined UI change is ready to go out, or someone says "ship the design", "open the PR for this screen" or "write up what we decided". Last stage of `design-loop`.
----
-
-# Design deliver
+# Stage: deliver
 
 Gets the change into review and leaves a trail for next time. Two outputs: an open PR and
 a design note.
 
-Read the house file first (`docs/agents/house.md`, or wherever `CLAUDE.md` /
-`AGENTS.md` points). Use its Code, Pull requests, Decisions and docs, and Design sections.
-If it's missing or a field is empty, read the code and ask.
-
 ## 1. Pre-flight
 
-- `design-refine` ended clean: no blocker or major left, acceptance line met.
+- The refine stage ended clean: no blocker or major left, acceptance line met.
 - The house file's full check (lint, types, tests) passes.
 - Before/after captures exist for every touched surface, every theme, same viewport.
 - No scratch sheets or captures are staged for commit.

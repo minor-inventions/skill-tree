@@ -1,16 +1,7 @@
----
-name: design-define
-description: Turn a design request into a one-paragraph brief with a single acceptance line, the house design rules that apply quoted word for word, and a check for the same pattern elsewhere in the product. Use before drawing or editing any UI, when a polish request has no clear bar ("make this feel better"), or when someone asks what "done" looks like for a screen. Second stage of `design-loop`; every later round is judged against the acceptance line it writes.
----
-
-# Design define
+# Stage: define
 
 Writes down what this piece is for and what would make it right, before anyone draws or
 edits. Short on purpose: one paragraph, one sentence, a few quotes.
-
-Read the house file first (`docs/agents/house.md`, or wherever `CLAUDE.md` /
-`AGENTS.md` points). Use its People, Product and Design sections. If it's missing or a
-field is empty, read the code and ask.
 
 ## 1. The brief
 
@@ -20,7 +11,7 @@ One paragraph, five things:
 - **What it must do** for them, in plain words.
 - **What's out**: the neighbours and states this work doesn't touch.
 - **Constraints** from the house file: platform limits, product beliefs that apply.
-- **Inputs** from `design-discover`, if it ran: the read, in a clause.
+- **Inputs** from the discover stage, if it ran: the read, in a clause.
 
 If the paragraph needs two paragraphs, the scope is two pieces. Say so and split.
 

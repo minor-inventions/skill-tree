@@ -1,6 +1,6 @@
 ---
 name: product-compass
-description: Head-of-product help, on request only. Frames a fuzzy product question, tests the trade-offs against the product's users and beliefs, takes a clear position, then leaves a decision record or a short brief. Writes no production code. Use when someone explicitly asks for product compass or head-of-product thinking: "should we build this", "help me frame this problem", "which of these directions", "is this worth doing", "write a product brief", "turn this into a PRD".
+description: Head-of-product help, on request only. Owns the first step from an idea: is this the right problem, and should we do it at all. Frames a fuzzy product question, tests the trade-offs against the product's users and beliefs, takes a clear position, then leaves a decision record or a short brief. Writes no production code, and hands off to `grill`, `concept-loop` or `to-spec`. Use when someone explicitly asks for product compass or head-of-product thinking: "should we build this", "help me frame this problem", "which of these directions", "is this worth doing", "write a product brief", "turn this into a PRD".
 disable-model-invocation: true
 ---
 

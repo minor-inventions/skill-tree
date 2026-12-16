@@ -1,6 +1,6 @@
 ---
 name: grill
-description: Interview the owner about an idea, feature, plan or design until nothing about it is ambiguous, before anything is written up or built. Asks in rounds, each question with a recommended answer; looks up facts itself and only asks about decisions; pushes back when an answer breaks the product's beliefs or scope; offers a prototype when only running code can settle a question. Use when someone describes a feature or change ("I want the app to...", "what if we..."), says "grill me", "stress-test this", "poke holes in this plan", "talk this through before we build", or when another skill needs open decisions settled.
+description: Interview the owner about an idea, feature, plan or design until nothing about it is ambiguous, before anything is written up or built. Asks in rounds, each question with a recommended answer; looks up facts itself and only asks about decisions; pushes back when an answer breaks the product's beliefs or scope; offers a prototype when only running code can settle a question. Use when someone describes a feature or change ("I want the app to...", "what if we..."), says "grill me", "stress-test this", "poke holes in this plan", "talk this through before we build", or when another skill needs open decisions settled. Assumes the idea is worth doing; whether it is belongs to `product-compass`, and comparing whole interaction models belongs to `concept-loop`.
 ---
 
 # Grill

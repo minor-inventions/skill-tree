@@ -1,6 +1,6 @@
 {
   "name": "plan",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Settle what to build: interview, product calls, specs, tickets, decision records.",
   "author": { "name": "Minor Inventions" },
   "homepage": "https://github.com/minor-inventions/skill-tree",

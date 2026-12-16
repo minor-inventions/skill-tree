@@ -1,16 +1,7 @@
----
-name: design-discover
-description: Gather prior art for one UI problem before designing it: the components the repo already has for it, what earlier design notes and decisions concluded, and how other products handle it. Ends with a take-and-avoid shortlist and a short read of where the answer probably lies. Use before drawing a new screen or component, when someone asks "how do others handle this", wants examples or a scan of competitors, or wonders whether an idea goes against common practice. First stage of `design-loop`.
----
-
-# Design discover
+# Stage: discover
 
 Finds out what a good answer to this UI problem already looks like, before anyone draws.
-Critiquing finished work belongs to `design-refine`.
-
-Read the house file first (`docs/agents/house.md`, or wherever `CLAUDE.md` /
-`AGENTS.md` points). Use its Design and Decisions and docs sections. If it's missing or a
-field is empty, read the code and ask.
+Critiquing finished work belongs to the refine stage.
 
 Look in three places, in order. Most of the time the first two are enough.
 
@@ -57,13 +48,13 @@ on what to steer clear of. If an item has nothing to steer clear of, study it ag
 
 Finish with **the read**: a few sentences on where common practice agrees, where it's
 still unsettled, which of the repo's components come closest, and what options remain as a
-result. `design-define` and `design-develop` start from it.
+result. The define and develop stages start from it.
 
 ## Where the shortlist goes
 
 Outside examples are the hardest part for anyone else to find again. When the read
 influenced a decision, post the linked shortlist as a comment on the tracker issue. Record
-the decision itself in the design note from `design-deliver`, or in a comment by the code,
+the decision itself in the design note from the deliver stage, or in a comment by the code,
 and keep it separate from the list of links.
 
 ## Done when

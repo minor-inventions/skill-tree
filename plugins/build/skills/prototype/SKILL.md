@@ -1,6 +1,6 @@
 ---
 name: prototype
-description: Write throwaway code that answers one open question, then hand back the decision and delete or park the code. Two shapes - a tiny terminal app for logic, state or data-shape questions, and several structurally different UI variants with a switcher for "what should this look like" questions. Use when someone says "prototype", "spike", "try it out first", "sanity-check this behavior", "show me a few layouts", or when only running code can settle a design or product question.
+description: Write throwaway code that answers one open question, then hand back the decision and delete or park the code. Two shapes - a tiny terminal app for logic, state or data-shape questions, and several structurally different UI variants with a switcher for "what should this look like" questions about one piece whose interaction model is already settled (if the model itself is still open, use `concept-loop`). Use when someone says "prototype", "spike", "try it out first", "sanity-check this behavior", "show me a few layouts", or when only running code can settle a design or product question.
 ---
 
 # Prototype
@@ -22,6 +22,9 @@ Write the question in one sentence, then choose:
   Build a tiny terminal app. See [references/logic.md](references/logic.md).
 - **UI:** "What should this screen, panel, empty state or step look like?" Build 3 to 5
   structurally different variants with a switcher. See [references/ui.md](references/ui.md).
+  This is for one piece inside a settled interaction model. If how the feature works is
+  still open (several whole flows, none agreed), use `concept-loop` instead; it calls
+  back here for any single question only running code can settle.
 
 Picking the wrong shape wastes the prototype. If it's unclear and nobody is around to ask,
 let the location decide: server-side or library code gets a logic prototype, a page or

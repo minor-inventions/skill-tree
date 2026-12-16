@@ -1,20 +1,11 @@
----
-name: design-refine
-description: Build the picked design through the repo's normal path, then critique the rendered result against the house design rules, tokens and the acceptance line, fix, and repeat until no blocker or major finding is left. Also runs review-only to give a design verdict on a diff or a running screen. Use after the owner picks a concept, when a UI change needs a design check before merge, or when someone asks "does this meet the bar?". Fourth stage of `design-loop`.
----
-
-# Design refine
+# Stage: refine
 
 Build, look, critique, fix, look again. Judged on the rendered surface, never from the
 source alone.
 
-Read the house file first (`docs/agents/house.md`, or wherever `CLAUDE.md` /
-`AGENTS.md` points). Use its Code, Design and Pull requests sections. If it's missing or a
-field is empty, read the code and ask.
-
 ## Modes
 
-- **Build and refine** (default in `design-loop`): build the pick, then critique until
+- **Build and refine** (default inside the loop): build the pick, then critique until
   clean.
 - **Review-only**: report findings on a diff or a running screen; don't change code.
   With explicit permission, apply only fixes that change exactly one value: swapping in
@@ -25,7 +16,7 @@ Say which mode ran.
 ## 1. Build
 
 Build the pick through the repo's usual path, from the house file's Code section. Use
-`tdd` where there is logic to pin down. Reuse the components `design-discover` found.
+`tdd` where there is logic to pin down. Reuse the components the discover stage found.
 
 ## 2. Gather evidence
 
@@ -56,7 +47,7 @@ that cites none of these is taste, and gets labelled as taste.
 
 Look for:
 
-- **Acceptance**: does the rendered result meet the acceptance line from `design-define`?
+- **Acceptance**: does the rendered result meet the acceptance line from the define stage?
 - **Token discipline**: raw colors, spacing or radii where a token exists; a fill color
   used for text where the tokens define a separate text variant.
 - **Color roles**: a color doing a job its role doesn't cover (a brand color as a link, a
@@ -93,7 +84,8 @@ Fix blockers and majors, re-render, re-capture the same targets, and critique ag
 when no blocker or major is left and the acceptance line holds.
 
 Count rounds per element. Two rounds that still miss on the same element hit the ceiling:
-stop and go back to `design-develop` for that element, as `design-loop` describes.
+stop and go back to the develop stage for that element, as the two-round ceiling in
+`SKILL.md` describes.
 
 ## Traps
 

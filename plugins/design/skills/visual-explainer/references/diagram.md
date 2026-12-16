@@ -1,12 +1,8 @@
----
-name: diagram
-description: Draw one clean diagram as inline SVG (boxes and arrows, a sequence, or layers), saved as a standalone `.svg` file or an HTML snippet, readable in both light and dark mode with no brand fonts or colors. Picks the diagram type from the question, keeps it under about 12 nodes and labels every arrow with a verb. Use when someone asks to "draw a diagram", "sketch the architecture", "show how these talk to each other", "draw the request flow", "show the layers", or needs one figure for a README, PR, doc or explainer. For a whole explainer page use `visual-explainer`.
----
-
-# Diagram
+# Single diagram
 
 One picture that answers one question about structure or flow. Hand-written SVG, no
-library, no external files.
+library, no external files. The output is the figure alone, not a page: no argument, no
+sections, no theme guide. Use it for a README, a PR, a doc, or a section of an explainer.
 
 ## 1. Name the question
 
@@ -22,7 +18,7 @@ pressing Pay and the order being saved?" If there are two questions, draw two di
 | What sits on top of what? What can call what? | **Layers** | Stacked horizontal bands, top layer depends on the ones below |
 
 If none fits, a boxes-and-arrows diagram with a clear reading direction usually works.
-For data (trends, amounts) don't use this skill; draw a chart.
+For data (trends, amounts) don't draw a diagram; draw a chart.
 
 ## 3. Cut it down
 
@@ -45,7 +41,7 @@ For data (trends, amounts) don't use this skill; draw a chart.
 ## 5. Style for light and dark
 
 - No brand fonts or brand colors. Use `font-family: system-ui, sans-serif` and the
-  neutral palette in [references/svg-kit.md](references/svg-kit.md).
+  neutral palette in [svg-kit.md](svg-kit.md).
 - Colors come from CSS variables defined inside the SVG's `<style>`, with a
   `@media (prefers-color-scheme: dark)` block that swaps them. Lines and text use
   `currentColor` or a variable, never a fixed black.
@@ -59,7 +55,7 @@ For data (trends, amounts) don't use this skill; draw a chart.
 
 ## 6. Build
 
-Start from the skeleton in [references/svg-kit.md](references/svg-kit.md). Lay nodes out
+Start from the skeleton in [svg-kit.md](svg-kit.md). Lay nodes out
 on a simple grid (for example columns every 200px, rows every 100px) so things line up;
 compute positions rather than eyeballing them. Route arrows straight or with one right-angle
 bend; avoid crossings, and if one can't be avoided, cross at a right angle.
@@ -68,8 +64,8 @@ Output one of:
 
 - **A standalone `.svg` file** for a README, doc or PR. Save it where the user says, or
   beside the doc it belongs to.
-- **An HTML snippet** (the `<svg>` element alone) to paste into a page or into
-  `visual-explainer`.
+- **An HTML snippet** (the `<svg>` element alone) to paste into a page, including
+  an explainer.
 
 ## 7. Check
 

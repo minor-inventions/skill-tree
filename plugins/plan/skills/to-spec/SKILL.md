@@ -1,6 +1,6 @@
 ---
 name: to-spec
-description: Write an agreed feature up as one tracker issue with a plain-language top half (problem, what we're building, a "Done when" list a person can check by hand, what we're not doing) and a short section for agents. Shows the draft and publishes only after a yes. Use right after a `grill` session, or when someone says "spec this", "turn this into a spec", "write it up", or "make an issue for this".
+description: Write an agreed feature up as one tracker issue with a plain-language top half (problem, what we're building, a "Done when" list a person can check by hand, what we're not doing) and a short section for agents. Shows the draft and publishes only after a yes. Takes the result of `grill`, `concept-loop` or `product-compass`. Use right after one of those, or when someone says "spec this", "turn this into a spec", "write it up", or "make an issue for this".
 ---
 
 # To spec

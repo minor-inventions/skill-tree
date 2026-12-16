@@ -25,8 +25,8 @@ for example `/plan:grill`.
 
 | Skill | What it does |
 |---|---|
-| `grill` | Asks about an idea in rounds, each question with a recommended answer, until nothing is ambiguous |
-| `product-compass` | Head-of-product help: frames the question, weighs trade-offs, recommends. Runs only when typed |
+| `grill` | Settles the open decisions of an idea worth doing, in rounds, each question with a recommended answer |
+| `product-compass` | Is this the right problem, and should we do it at all? Frames it, weighs trade-offs, recommends. Runs only when typed |
 | `to-spec` | Writes the agreed feature up as an issue with a plain-language "Done when" |
 | `to-tickets` | Splits a spec into thin tickets, each sized for one agent session |
 | `decisions` | Writes decision records and keeps the glossary straight; ships a numbering script |
@@ -42,21 +42,15 @@ for example `/plan:grill`.
 | `pr` | Opens a PR a non-engineer can read: what changes, proof, and how easy it is to undo |
 | `resolving-merge-conflicts` | Resolves each conflict from what both sides meant |
 | `architecture` | Finds modules that could do more behind a smaller interface, and talks it through first |
-| `prototype` | Throwaway code that answers one question, then gets out of the way |
+| `prototype` | Throwaway code that answers one question only running code can settle, then gets out of the way |
 
 **design**: shape and polish the interface.
 
 | Skill | What it does |
 |---|---|
 | `concept-loop` | For a feature whose shape is open: several complete interaction models, compared, the owner picks |
-| `design-loop` | Routes design work on one piece through the five stages below |
-| `design-discover` | What the product already ships, past design notes, how others solve it |
-| `design-define` | A one-paragraph brief with one acceptance line and the rules that apply |
-| `design-develop` | Two to four different concepts on one HTML sheet |
-| `design-refine` | Build, then critique the rendered result until it's clean |
-| `design-deliver` | Hand off to a PR and leave a design note for next time |
-| `visual-explainer` | One self-contained HTML page that explains an argument mostly in pictures |
-| `diagram` | One clean inline-SVG diagram |
+| `design-loop` | One piece of a decided design through discover, define, develop, the owner's pick, refine and deliver; also a review-only design verdict |
+| `visual-explainer` | One self-contained HTML page that explains an argument mostly in pictures, or one clean inline-SVG diagram |
 
 **upkeep**: keep the work moving.
 
@@ -67,8 +61,27 @@ for example `/plan:grill`.
 | `reclaim-disk` | Finds old worktrees and rebuildable caches, removes one at a time with a yes |
 | `writing-for-agents` | How to write skills and CLAUDE.md files agents follow the same way every run |
 
-The usual path runs `grill` → `to-spec` → `to-tickets` → `tdd` → `code-review` → `pr`.
-Use `concept-loop` or `design-loop` when the question is what it should look like.
+## From idea to concept
+
+Each skill does one step and hands to the next:
+
+```
+idea → product-compass → grill → concept-loop → to-spec
+                           │          │
+                           └──────────┴→ prototype
+```
+
+- `product-compass`: is this the right problem, and should we do it at all? Skip it when
+  the answer is obvious.
+- `grill`: settle the open decisions of an idea already worth doing.
+- `concept-loop`: when how the feature works is still open, compare whole interaction
+  models and get a pick. Skip it when the shape is already agreed.
+- `prototype`: called from `grill` or `concept-loop` for a single question only running
+  code can settle.
+- `to-spec`: write the result up as one issue.
+
+From there the usual path runs `to-spec` → `to-tickets` → `tdd` → `code-review` → `pr`.
+Use `design-loop` for one piece of an already-decided design.
 
 ## The house file
 
