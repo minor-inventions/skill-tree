@@ -1,0 +1,33 @@
+{
+  "name": "skill-tree",
+  "description": "Portable agent skills for planning, building, designing and keeping a repo tidy.",
+  "owner": {
+    "name": "Minor Inventions"
+  },
+  "plugins": [
+    {
+      "name": "plan",
+      "source": "./plugins/plan",
+      "description": "Settle what to build: interview, product calls, specs, tickets, decision records.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "build",
+      "source": "./plugins/build",
+      "description": "Build and ship it: test-first, bug hunting, review, PRs, merge conflicts, architecture, prototypes.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Shape and polish the interface: concept loop, design loop and its stages, visual explainers, diagrams.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "upkeep",
+      "source": "./plugins/upkeep",
+      "description": "Keep the work going: handoffs, retros, disk cleanup, writing docs agents follow.",
+      "version": "0.1.0"
+    }
+  ]
+}

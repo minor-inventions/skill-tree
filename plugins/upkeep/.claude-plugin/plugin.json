@@ -1,0 +1,9 @@
+{
+  "name": "upkeep",
+  "version": "0.1.0",
+  "description": "Keep the work going: handoffs, retros, disk cleanup, writing docs agents follow.",
+  "author": { "name": "Minor Inventions" },
+  "homepage": "https://github.com/minor-inventions/skill-tree",
+  "repository": "https://github.com/minor-inventions/skill-tree",
+  "license": "MIT"
+}

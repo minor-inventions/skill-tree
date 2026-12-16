@@ -1,0 +1,9 @@
+{
+  "name": "design",
+  "version": "0.1.0",
+  "description": "Shape and polish the interface: concept loop, design loop and its stages, visual explainers, diagrams.",
+  "author": { "name": "Minor Inventions" },
+  "homepage": "https://github.com/minor-inventions/skill-tree",
+  "repository": "https://github.com/minor-inventions/skill-tree",
+  "license": "MIT"
+}
